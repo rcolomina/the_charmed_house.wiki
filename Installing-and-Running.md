@@ -6,5 +6,5 @@ Once it has been installed, you just have to run it typing the command:
  
 **./main**
 
-Then the game will start on your. 
+Then the game will start on your Linux console. 
 
