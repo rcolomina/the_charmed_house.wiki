@@ -1,9 +1,11 @@
-Welcome to the TheCharmedHouse wiki! 
+Welcome to the TheCharmedHouse github wiki! 
 
-This title is just an instance of a conversational game that could be created by the engine which is being building in this project. Eventually it will be changed to something more proper like "Converstional Games Engine".
+The title is just an example of instance for an old style conversational game adventure. The project try to be a parser or engine create a lot of them. Eventually, the project's name will be changed to something more proper like "Game Engine for building Old Style Text Game Adventures".
 
-As much as possible, the object oriented programming has been used on this project. This is the way that I encourage collaborators to keep working. 
+Programming philosophy is being fit to oriente object programming. In this way, I encourage each collaborators to keep working with it. 
 
-You are free to put your code here.
+You are free to put your code here, do not hesitate to do a collaboration.
 
-I hope you enjoy!!
+I hope you enjoy having a look to this project.
+
+Thanks you very much!
