@@ -1,3 +1,0 @@
-Currently this is being develop for Linux system operate systems. Unfortunatelly, this engine may be installed and compiled only in this kind of arquitectures.
-
-Once you have cloned this repository, what you have to do to start the application is execute its makefile executing the command "make". Then, the compilation will start returning a single executable on the same folder where the Makefile is found.
