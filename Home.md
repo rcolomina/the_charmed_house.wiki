@@ -1,4 +1,4 @@
-Welcome to the TheCharmedHouse github wiki!  
+Welcome to the TheCharmedHouse GitHub wiki!  
 
 This title is just the first example for an instance that is going to be the output of this projects. This GitHub pretends to be a workplace to build a game engine for old style conversational game adventures, which is actually its goal. The project is trying to be a parser from configuration files, to create automatically a lot of them. Eventually, the project's name will be changed to something more proper like "Game Engine for building Old Style Text Game Adventures", a little long :). 
 
