@@ -1,10 +1,16 @@
-Currently this is being develop only for Linux OS. Unfortunatelly, this engine may just be installed and compiled in those kind of arquitectures. 
+Currently this is being develop only on Linux DEBIAN. This engine can only work on Linux environments.
 
-To start to play or to develop, once you have cloned it, you can compile the project with a simple "make". The compiler that has been used is g++ (Debian 4.9.2-10) 4.9.2 and C++11 as standard.
+To start to play or to develop once you have cloned it: 
 
-Once it has been installed, you just have to run it typing the command:
+$ git clone https://github.com/rcolomina/TheCharmedHouse
+
+You should compile it doing "make" on top of the project folder. Compiler used is g++ (Debian 4.9.2-10) 4.9.2 and the standard language C++11.
+
+Once it has been installed you can now run it typing the command:
  
 **./main**
 
-Then the game will start on your Linux console. 
+The game will start on your Linux console.
+
+Enjoy! 
 
