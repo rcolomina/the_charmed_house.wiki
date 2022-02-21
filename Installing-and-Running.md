@@ -1,4 +1,4 @@
-Currently this is being develop only on Linux DEBIAN. This engine can only work on Linux environments.
+Currently this is being develop only on Linux DEBIAN. This engine can only work on Linux based environments.
 
 To start to play or to develop once you have cloned it: 
 
