@@ -1,6 +1,6 @@
 Currently this is being develop only on Linux DEBIAN. This engine can only work on Linux based environments.
 
-To start to play or to develop once you have cloned it: 
+To start to play or to develop once you must start cloning it: 
 
 $ git clone https://github.com/rcolomina/TheCharmedHouse
 
